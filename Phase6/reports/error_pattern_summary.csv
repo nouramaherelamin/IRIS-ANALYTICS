@@ -1,0 +1,11 @@
+Model,Actual,Predicted,Count
+Decision Tree,Iris-versicolor,Iris-virginica,4
+Decision Tree,Iris-virginica,Iris-versicolor,2
+KNN,Iris-versicolor,Iris-virginica,1
+KNN,Iris-virginica,Iris-versicolor,3
+Logistic Regression,Iris-versicolor,Iris-virginica,3
+Logistic Regression,Iris-virginica,Iris-versicolor,1
+Random Forest,Iris-versicolor,Iris-virginica,3
+Random Forest,Iris-virginica,Iris-versicolor,3
+SVM,Iris-versicolor,Iris-virginica,3
+SVM,Iris-virginica,Iris-versicolor,1

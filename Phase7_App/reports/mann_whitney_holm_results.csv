@@ -1,0 +1,13 @@
+Feature,Group1,Group2,U_Statistic,Raw_P_Value,Holm_Adjusted_P_Value,Significant_Alpha_0.05
+SepalLengthCm,Iris-setosa,Iris-versicolor,168.5,8.34582714594069e-14,1.669165429188138e-13,True
+SepalLengthCm,Iris-setosa,Iris-virginica,38.5,6.396699069396538e-17,1.9190097208189615e-16,True
+SepalLengthCm,Iris-versicolor,Iris-virginica,526.0,5.869006410664197e-07,5.869006410664197e-07,True
+SepalWidthCm,Iris-setosa,Iris-versicolor,2305.5,2.983442275346375e-13,8.950326826039125e-13,True
+SepalWidthCm,Iris-setosa,Iris-virginica,2073.5,1.1808768215413658e-08,2.3617536430827315e-08,True
+SepalWidthCm,Iris-versicolor,Iris-virginica,841.0,0.004572142206879863,0.004572142206879863,True
+PetalLengthCm,Iris-setosa,Iris-versicolor,0.0,5.634269830542843e-18,1.690280949162853e-17,True
+PetalLengthCm,Iris-setosa,Iris-virginica,0.0,5.648432865733372e-18,1.690280949162853e-17,True
+PetalLengthCm,Iris-versicolor,Iris-virginica,44.5,9.133544727668256e-17,9.133544727668256e-17,True
+PetalWidthCm,Iris-setosa,Iris-versicolor,0.0,2.5081060795249738e-18,7.524318238574921e-18,True
+PetalWidthCm,Iris-setosa,Iris-virginica,0.0,2.6692584156380542e-18,7.524318238574921e-18,True
+PetalWidthCm,Iris-versicolor,Iris-virginica,49.0,9.698045444914185e-17,9.698045444914185e-17,True

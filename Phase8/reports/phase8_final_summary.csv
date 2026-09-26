@@ -1,0 +1,2 @@
+Project,Phase,Status,Rows,Species,Original_Features,PCA_PC1_PC2_Variance,Dashboard,Testing,Leakage_Control,Final_Report
+Iris Advanced Analytics,8,Completed,150,3,4,0.9579,Streamlit,pytest,Id excluded from ML,reports/FINAL_REPORT.md

@@ -1,0 +1,6 @@
+Id,SepalLengthCm,SepalWidthCm,PetalLengthCm,PetalWidthCm,Species
+10,4.9,3.1,1.5,0.1,Iris-setosa
+35,4.9,3.1,1.5,0.1,Iris-setosa
+38,4.9,3.1,1.5,0.1,Iris-setosa
+102,5.8,2.7,5.1,1.9,Iris-virginica
+143,5.8,2.7,5.1,1.9,Iris-virginica

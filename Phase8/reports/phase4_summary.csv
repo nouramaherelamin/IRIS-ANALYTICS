@@ -1,0 +1,2 @@
+Rows,Original_Features,Engineered_Features,PC1_Explained,PC2_Explained,PC1_PC2_Cumulative,PCs_for_90pct,Strongest_Absolute_Correlation_Pair,Strongest_Absolute_Correlation
+150,4,5,0.7277045209380132,0.23030523267680633,0.9580097536148195,2,PetalWidthCm ↔ PetalArea,0.9802289391845113

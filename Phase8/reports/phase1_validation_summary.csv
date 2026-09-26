@@ -1,0 +1,13 @@
+Metric,Value
+Rows,150
+Columns,6
+Missing cells,0
+Exact duplicate rows,0
+Duplicate observations excluding Id,3
+Constant columns,0
+Near-constant columns (<=2 unique),0
+Species count,3
+Balanced classes,True
+Id leakage detected,True
+IQR outlier cells,4
+Z-score > 3 outlier cells,1

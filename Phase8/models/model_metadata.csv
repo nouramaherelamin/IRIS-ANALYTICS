@@ -1,0 +1,2 @@
+Candidate_Model,Selection_Metric,Selection_Value,Features,Excluded_Identifier,Target,CV
+Logistic Regression,Out-of-fold Macro F1,0.9733226623982927,"SepalLengthCm, SepalWidthCm, PetalLengthCm, PetalWidthCm",Id,Species,"Stratified 5-Fold, shuffle=True, random_state=42"

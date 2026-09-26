@@ -1,0 +1,7 @@
+Column,Data Type,Role,Description,Unique,Missing %
+Id,int64,Identifier,Unique row identifier,150,0.0
+SepalLengthCm,float64,Feature,Iris morphological measurement in cm,35,0.0
+SepalWidthCm,float64,Feature,Iris morphological measurement in cm,23,0.0
+PetalLengthCm,float64,Feature,Iris morphological measurement in cm,43,0.0
+PetalWidthCm,float64,Feature,Iris morphological measurement in cm,22,0.0
+Species,object,Target,Iris species target label,3,0.0

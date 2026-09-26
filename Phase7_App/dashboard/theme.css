@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap");
+
+:root {
+  --iris-deep:#4B2E83;
+  --iris-dark:#32145F;
+  --iris-violet:#7651A8;
+  --iris-lavender:#B9A0D9;
+  --iris-soft:#EDE5F7;
+  --iris-bg:#FAF9FC;
+  --iris-text:#29233A;
+  --iris-muted:#766F84;
+  --iris-border:#E4DDEA;
+}
+
+.stApp { background:var(--iris-bg) !important; color:var(--iris-text) !important; }
+.main .block-container { max-width:1580px !important; padding:18px 28px 48px !important; }
+
+section[data-testid="stSidebar"] {
+  background:linear-gradient(180deg,#241043 0%,#32145F 55%,#4B2E83 100%) !important;
+  border-right:1px solid rgba(255,255,255,.12) !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button {
+  width:100% !important;
+  min-height:43px !important;
+  margin:3px 0 !important;
+  border-radius:13px !important;
+  border:1px solid rgba(255,255,255,.10) !important;
+  background:rgba(255,255,255,.035) !important;
+  color:#F7F2FC !important;
+  text-align:left !important;
+  padding-left:15px !important;
+  box-shadow:none !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+  background:rgba(185,160,217,.20) !important;
+  border-color:rgba(255,255,255,.22) !important;
+  transform:translateX(3px) !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+  background:linear-gradient(100deg,#9B78C5,#7651A8) !important;
+  color:#fff !important;
+  border-color:#B9A0D9 !important;
+  box-shadow:0 9px 22px rgba(0,0,0,.18) !important;
+}
+
+.quick-nav-title {
+  color:#8B7A9E;
+  font-size:8px;
+  letter-spacing:.24em;
+  font-weight:800;
+  margin:8px 2px 7px;
+}
+
+.hero {
+  min-height:300px !important;
+  border-radius:23px !important;
+  border:1px solid var(--iris-border) !important;
+  box-shadow:0 16px 42px rgba(75,46,131,.11) !important;
+}
+
+.hero-title {
+  font-family:"Playfair Display",serif !important;
+  font-size:50px !important;
+  color:var(--iris-dark) !important;
+}
+
+.kpi, .card {
+  background:#fff !important;
+  border:1px solid var(--iris-border) !important;
+  box-shadow:0 8px 25px rgba(75,46,131,.06) !important;
+}
+
+.kpi:hover, .card:hover {
+  border-color:var(--iris-lavender) !important;
+}
+
+.stButton > button {
+  border-radius:12px !important;
+  font-weight:700 !important;
+}
+
+.stButton > button[kind="primary"] {
+  background:linear-gradient(100deg,var(--iris-deep),var(--iris-violet)) !important;
+  border-color:var(--iris-deep) !important;
+  color:#fff !important;
+}
+
+div[data-baseweb="select"] > div,
+div[data-testid="stNumberInput"] input {
+  border-color:var(--iris-border) !important;
+  border-radius:11px !important;
+  background:#fff !important;
+}
+
+.stTabs [aria-selected="true"] {
+  color:var(--iris-deep) !important;
+  background:var(--iris-soft) !important;
+  font-weight:800 !important;
+}
+
+.stDataFrame {
+  border:1px solid var(--iris-border) !important;
+  border-radius:12px !important;
+  overflow:hidden !important;
+}
+
+
+/* SAFE PREMIUM MOTION LAYER
+   Kept in external CSS so it cannot interfere with Python f-strings. */
+.main .block-container {
+  animation: irisPageIn .35s ease-out both;
+}
+@keyframes irisPageIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero {
+  animation: irisHeroIn .55s ease-out both;
+}
+@keyframes irisHeroIn {
+  from { opacity: 0; transform: scale(.992); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.card, .kpi, .species-card {
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.card:hover, .kpi:hover, .species-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(75,46,131,.09);
+}
+
+.species-card img {
+  transition: transform .35s ease;
+}
+.species-card:hover img {
+  transform: scale(1.025);
+}
+
+.stButton > button {
+  transition: transform .16s ease, box-shadow .18s ease, background-color .18s ease !important;
+}
+.stButton > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(75,46,131,.10) !important;
+}
+.stButton > button:active {
+  transform: scale(.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main .block-container, .hero {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition: none !important;
+  }
+}

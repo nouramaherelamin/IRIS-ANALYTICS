@@ -1,0 +1,6 @@
+Clustering_Configuration,Mean_Cluster_Purity
+KMeans_K2,0.75
+KMeans_K3,0.8339355011374282
+Hier_ward_K3,0.8586854460093897
+Hier_complete_K3,0.8327922077922079
+Hier_average_K3,0.8384879725085911

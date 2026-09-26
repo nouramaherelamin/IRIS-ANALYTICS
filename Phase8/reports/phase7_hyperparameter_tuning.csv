@@ -1,0 +1,6 @@
+Model,Best_CV_Macro_F1,Best_Params
+Logistic Regression,0.9732664995822891,{'model__C': 10}
+KNN,0.9732999164578111,"{'model__n_neighbors': 5, 'model__weights': 'uniform'}"
+Decision Tree,0.9598319029897977,"{'model__max_depth': 3, 'model__min_samples_leaf': 1}"
+Random Forest,0.9597984861142755,"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 1}"
+SVM,0.9732664995822891,"{'model__C': 10, 'model__gamma': 'scale', 'model__kernel': 'linear'}"

@@ -1,0 +1,9 @@
+Algorithm,Configuration,Clusters,Silhouette_Score,Adjusted_Rand_Index,Uses_Species_During_Clustering,Linkage
+KMeans,K=2,2,0.580184463257396,0.5681159420289855,False,
+KMeans,K=3,3,0.4589717867018717,0.6201351808870379,False,
+Agglomerative_Hierarchical,,2,0.5753869579723335,0.5437515388376617,False,ward
+Agglomerative_Hierarchical,,3,0.44553956399200406,0.6153229932145449,False,ward
+Agglomerative_Hierarchical,,2,0.4404892859954057,0.41015419538798,False,complete
+Agglomerative_Hierarchical,,3,0.4487911772434676,0.5726305793711641,False,complete
+Agglomerative_Hierarchical,,2,0.580184463257396,0.5681159420289855,False,average
+Agglomerative_Hierarchical,,3,0.47945127284080863,0.5621364251426576,False,average

@@ -1,0 +1,7 @@
+Algorithm,Linkage,Clusters,Silhouette_Score,Adjusted_Rand_Index,Uses_Species_During_Clustering
+Agglomerative_Hierarchical,ward,2,0.5753869579723335,0.5437515388376617,False
+Agglomerative_Hierarchical,ward,3,0.44553956399200406,0.6153229932145449,False
+Agglomerative_Hierarchical,complete,2,0.4404892859954057,0.41015419538798,False
+Agglomerative_Hierarchical,complete,3,0.4487911772434676,0.5726305793711641,False
+Agglomerative_Hierarchical,average,2,0.580184463257396,0.5681159420289855,False
+Agglomerative_Hierarchical,average,3,0.47945127284080863,0.5621364251426576,False

@@ -1,0 +1,7 @@
+Column,Rows,Missing Count,Missing %,Unique,Duplicate Count,Data Type,Constant,Near Constant <=2
+Id,150,0,0.0,150,0,int64,False,False
+SepalLengthCm,150,0,0.0,35,115,float64,False,False
+SepalWidthCm,150,0,0.0,23,127,float64,False,False
+PetalLengthCm,150,0,0.0,43,107,float64,False,False
+PetalWidthCm,150,0,0.0,22,128,float64,False,False
+Species,150,0,0.0,3,147,object,False,False

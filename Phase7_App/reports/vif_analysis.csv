@@ -1,0 +1,10 @@
+Feature,VIF,Potential_High_Multicollinearity
+PetalLengthCm,1132.8666681835768,True
+PetalToSepalLengthRatio,553.6199661319622,True
+PetalToSepalWidthRatio,399.13603781842085,True
+PetalWidthCm,338.5502958303394,True
+SepalLengthCm,303.53970913015087,True
+SepalArea,221.52586108702343,True
+PetalArea,164.47273679732083,True
+SepalAspectRatio,163.64258471924654,True
+SepalWidthCm,156.7052180906314,True

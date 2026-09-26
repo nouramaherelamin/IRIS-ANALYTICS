@@ -1,0 +1,4 @@
+Species,min,max,count
+Iris-setosa,1,50,50
+Iris-versicolor,51,100,50
+Iris-virginica,101,150,50
